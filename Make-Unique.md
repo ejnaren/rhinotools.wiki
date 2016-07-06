@@ -5,5 +5,5 @@
     3 All selected blocks of same definition will be replaced by a new block with a new definition.  
       The new block definition will have "#n" added to its name. Ie.: "WindowBlock#1","WindowBlock#2"..."WindowBlock#n".
 
-![Example of MakeUnique script](rhinotools/docs/images/ExampleImages MakeUnique.jpg)
+![Example of MakeUnique script](https://raw.githubusercontent.com/ejnaren/rhinotools/master/docs/images/ExampleImages%20MakeUnique.jpg)
 
