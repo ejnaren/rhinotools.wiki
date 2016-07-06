@@ -10,7 +10,3 @@ Options to use the function:
 * Add a new button with the following macro: ( _NoEcho !-_RunPythonScript "MakeUnique.py" _Echo )
 * Add an alias with the above command
 * Call the script directly by using this command: "-RunPythonScript MakeUnique.py"
-
-
-### Use:
-See the description for each script on its page.
