@@ -1,12 +1,12 @@
 #RhinoTools Docs:
 
-### Installation:
-With each file comes installation instructions.
-As a general rule of thumb:
-* All python files are installed by copying to the Rhino script folder. ie.: C:\Users\"USER"\AppData\Roaming\McNeel\Rhinoceros\5.0\scripts
+As of version 1.1 these tools are distributed as regular rhino plugins to make it easier for everybody.
+Thanks to McNeel for the awesome plugin compiler.
 
-Options to use the function:
-* Recommended: Import the bundled "Block Tools.rui" toolbar with readymade buttons to call the functions (found in the ui folder).
-* Add a new button with the following macro: ( _NoEcho !-_RunPythonScript "MakeUnique.py" _Echo )
-* Add an alias with the above command
-* Call the script directly by using this command: "-RunPythonScript MakeUnique.py"
+### Installation:
+1. Download the .rhi file found in the installer folder.
+2. Doubleclick it or drag drop into rhino window.
+3. Optionally drag drop the matching .rui file from the UI folder into window to get a toolbar.
+4. Enjoy.
+
+Any questions contact ejnaren@gmail.com for help.
